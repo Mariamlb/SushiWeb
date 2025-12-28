@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sakura Sushi</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand fs-3 fw-bold text-pink" href="#">🍣 Sakura Sushi</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sushi">Sushis</a></li>
+          <li class="nav-item"><a class="nav-link" href="#noodles">Noodles</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Accueil -->
+  <section id="home" class="vh-100 d-flex align-items-center justify-content-start text-light">
+    <div class="home-content ms-5"> <!-- ms-5 ajoute un margin-left pour ne pas coller au bord -->
+      <h1 class="display-3 fw-bold fade-in text-titre">Bienvenue chez Sakura<br> Sushi 🥢</h1>
+      <p class="lead fade-in-delay text-font">Plongez dans l’univers de Sakura Sushi : <br>des sushis frais, créatifs et savoureux, <br>servis dans une ambiance chic et cosy. <br>Un vrai voyage gustatif au cœur du Japon.</p>
+      <a href="#sushi" class="btn btn-pink mt-3 zoom-btn">Explorer le menu</a>
+    </div>
+</section>
+
+
+  <!-- Section Sushis -->
+  <section id="sushi" class="container py-3 text-light bg-white mt-5 sec">
+    <h2 class="text-center mb-5 fade-in color">🍣 Nos Sushis</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card sushi-card fade-up">
+          <img src="img/som2.jpg" class="card-img-top" alt="Sushi saumon">
+          <div class="card-body">
+            <h5 class="card-title">Sushi Saumon</h5>
+            <p class="card-text">Un sushi classique avec du saumon frais, une texture fondante et un goût délicat.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card sushi-card fade-up">
+          <img src="img/thon.jpg" class="card-img-top" alt="Sushi thon">
+          <div class="card-body">
+            <h5 class="card-title">Sushi Thon</h5>
+            <p class="card-text">Préparé avec du thon rouge tendre, légèrement relevé de sauce soja artisanale.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card sushi-card fade-up">
+          <img src="img/ve.jpg" class="card-img-top" alt="Sushi végétarien">
+          <div class="card-body">
+            <h5 class="card-title">Sushi Végétarien</h5>
+            <p class="card-text">Riz vinaigré, avocat, concombre et touche de sésame noir pour une harmonie parfaite.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Noodles -->
+  <section id="noodles" class="container py-5 text-light bg-black">
+    <h2 class="text-center mb-5 fade-in tiNO">🍜 Nos Noodles</h2>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card sushi-card fade-up">
+          <img src="img/ramen.jpg" class="card-img-top" alt="Ramen classique">
+          <div class="card-body">
+            <h5 class="card-title">Ramen Classique</h5>
+            <p class="card-text">Bouillon savoureux, nouilles fondantes, œuf mariné et viande tendre : un délice japonais.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card sushi-card fade-up">
+          <img src="img/Yaki Udon.jpeg" class="card-img-top" alt="Udon végétarien">
+          <div class="card-body">
+            <h5 class="card-title">Udon Végétarien</h5>
+            <p class="card-text">Nouilles épaisses dans un bouillon miso léger, accompagnées de tofu et légumes croquants.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-5 text-center text-light bg-f">
+    <div class="container">
+      <h2 class="mb-4 fade-in t">📞 Contactez-nous</h2>
+      <p>Email : contact@sakurasushi.com | Téléphone : +212 6 44 55 66 77</p>
+      <p>Adresse : 12 Rue de Kyoto, Casablanca</p>
+      <p class="mt-4">© 2025 Sakura Sushi - Tous droits réservés 🍣</p>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
